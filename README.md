@@ -19,6 +19,10 @@ the OpenRouter catalogue and applies a selection to Open WebUI. Developed and te
 only way to do this without patching Open WebUI's frontend (see
 [FINDINGS.md](FINDINGS.md#7-there-is-no-frontend-plugin-api-0135)).
 
+This repository is a **published snapshot** of that module. The private deployment stays the source
+of truth, so the two copies can drift; the tests here are the contract that matters. Treat the API
+below as stable and the internals as free to change.
+
 ## Install
 
 No dependencies. Python 3.9+.
